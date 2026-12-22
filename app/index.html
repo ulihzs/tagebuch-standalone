@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tagebuch</title>
+<meta name="theme-color" content="#2f4a3a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <a href="#/" class="brand"><img src="icon.svg" alt="" width="28" height="28"><span>Tagebuch</span></a>
+    <span id="syncState" class="sync" title="Datensicherung"></span>
+    <a href="#/einstellungen" class="iconbtn" aria-label="Einstellungen">⚙︎</a>
+  </header>
+  <nav class="nav">
+    <a href="#/" data-r="list"><span>📖</span>Einträge</a>
+    <a href="#/interview" data-r="interview"><span>💬</span>Interview</a>
+    <a href="#/neu" data-r="new" class="nav-new"><span>＋</span>Neu</a>
+    <a href="#/rueckblick" data-r="review"><span>📊</span>Rückblick</a>
+    <a href="#/fragen" data-r="ask"><span>❓</span>Fragen</a>
+    <a href="#/tags" data-r="tags" class="desk-only"><span>🏷️</span>Tags &amp; Co.</a>
+    <a href="#/export" data-r="export" class="desk-only"><span>📄</span>PDF-Export</a>
+  </nav>
+  <main id="view"></main>
+</div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

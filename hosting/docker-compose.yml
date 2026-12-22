@@ -1,0 +1,11 @@
+# Optional: die Web-App als reine Dateien per Nginx ausliefern (kein Backend, keine Daten auf dem Server).
+# Ordnerstruktur auf dem Server/NAS: docker-compose.yml und daneben der Ordner app/
+services:
+  tagebuch-web:
+    image: nginx:alpine
+    container_name: tagebuch-web
+    restart: unless-stopped
+    ports:
+      - "8085:80"
+    volumes:
+      - ./app:/usr/share/nginx/html:ro

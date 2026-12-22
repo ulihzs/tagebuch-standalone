@@ -1,0 +1,26 @@
+# Neutralinojs Build-Artefakte & heruntergeladene Binaries
+desktop/resources/
+desktop/dist/
+desktop/bin/
+desktop/.storage/
+release-assets/
+
+# Lokale Nutzerdaten (NIEMALS committen!)
+daten/
+data/
+einstellungen.json
+entries.json
+*.zip
+
+# Node.js / Logs
+node_modules/
+*.log
+
+# Betriebssystem & Editoren
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

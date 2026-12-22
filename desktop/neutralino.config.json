@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+  "applicationId": "org.tagebuch.standalone",
+  "version": "2.0.0",
+  "defaultMode": "window",
+  "port": 47615,
+  "documentRoot": "/resources/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "injectGlobals": true,
+  "injectClientLibrary": true,
+  "logging": { "enabled": false, "writeToLogFile": false },
+  "nativeAllowList": [
+    "app.exit",
+    "events.*",
+    "os.getPath",
+    "os.showSaveDialog",
+    "filesystem.getStats",
+    "filesystem.createDirectory",
+    "filesystem.readFile",
+    "filesystem.writeFile",
+    "filesystem.readBinaryFile",
+    "filesystem.writeBinaryFile",
+    "filesystem.readDirectory",
+    "filesystem.move",
+    "filesystem.remove"
+  ],
+  "globalVariables": {},
+  "modes": {
+    "window": {
+      "title": "Tagebuch",
+      "width": 1200,
+      "height": 820,
+      "minWidth": 420,
+      "minHeight": 500,
+      "center": true,
+      "resizable": true,
+      "icon": "/resources/icon-512.png",
+      "enableInspector": false,
+      "exitProcessOnClose": false
+    }
+  },
+  "cli": {
+    "binaryName": "tagebuch",
+    "resourcesPath": "/resources/",
+    "extensionsPath": "/extensions/",
+    "clientLibrary": "/resources/neutralino.js",
+    "binaryVersion": "6.11.0",
+    "clientVersion": "6.11.0"
+  }
+}
